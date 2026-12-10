@@ -19,7 +19,7 @@ import textwrap
 #######################
 
 # Project name
-project = "Memcached"
+project = "Memcached rock documentation"
 
 # Author name; used in the default copyright statement in the page footer
 author = "Canonical Ltd."
