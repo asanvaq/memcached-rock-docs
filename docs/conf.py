@@ -19,8 +19,7 @@ import textwrap
 #######################
 
 # Project name
-# TODO: Update with the official name of your project (e.g., "LXD documentation")
-project = "Project documentation"
+project = "Memcached"
 
 # Author name; used in the default copyright statement in the page footer
 author = "Canonical Ltd."
@@ -128,12 +127,10 @@ rediraffe_dir_only = True
 
 # This description is included in llms.txt to provide some initial context for your
 # product docs.
-# TODO: Add a description in the form "This is the documentation for <product name>,
-# <first sentence of home page>".
 llms_txt_description = textwrap.dedent(
     """\
-    This is the documentation for the Sphinx Stack, a template repository that helps you
-    set up, build, and publish Sphinx documentation.
+    This is the documentation for the Memcached Ubuntu rock, a minimal container image
+    for running the high-performance, distributed memory object caching system.
     """
 )
 
