@@ -1,6 +1,8 @@
 (run)=
 
-# Run the Memcached rock
+# Get started
+
+Run the Memcached rock and verify the server with a basic read/write request.
 
 Use a container runtime such as Docker to start the Memcached rock:
 
